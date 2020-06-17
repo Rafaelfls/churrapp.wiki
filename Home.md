@@ -28,3 +28,17 @@
 * acompanhamentoFavorito (string)
 * idade (integer e não pode ser nulo)
 * quantidadeCome (integer)
+# Tipos dos Itens
+1. Vaca
+2. Porco
+3. Frango
+4. Peixe
+5. Exótico
+6. Acompanhamentos
+7. Bebidas
+8. Bebidas Alcoólicas
+9. Descartáveis
+10. Utensílios
+11. Utensílios Consumíveis
+12. Diversão
+13. Temperos
