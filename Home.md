@@ -16,6 +16,7 @@
 * data (date [YYYY:MM:DD])
 * convidados (integer)
 * usuario_id (string, id do organizador do churrasco)
+* churrasCode (string e não pode ser nula)
 ## Usuário
 * id (string)
 * nome (string e não pode ser nula)
